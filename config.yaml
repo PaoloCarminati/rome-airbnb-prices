@@ -1,0 +1,14 @@
+# Settings of the project. Change them and run the pipeline again.
+
+source_url: https://data.insideairbnb.com/italy/lazio/rome/2026-09-17/data/listings.csv.gz
+
+# Which price quotes are compared
+first_checkin: 2026-09-01
+last_checkin: 2026-10-31
+max_nights: 7          # longer stays have large discounts
+min_price: 20          # euros per night: values outside the limits are treated as errors or exceptions
+max_price: 1000
+
+# How the models are tested
+test_share: 0.2        # part of the listings kept aside for the final test
+random_seed: 42

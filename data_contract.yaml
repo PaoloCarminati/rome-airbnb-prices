@@ -1,0 +1,36 @@
+# Data contract of the table "listings": the only data used by the models.
+# If a rule is broken, the pipeline stops.
+
+dataset: listings
+description: One row per Airbnb listing in Rome with a price for a short stay
+source: Inside Airbnb, Rome, September 2026
+owner: Repository owner
+
+# Privacy: the original file has 90 columns, many about the hosts. Only the columns
+# listed below are kept. No column name may contain these words.
+forbidden_words: [host, name, url, description, license, picture, latitude, longitude]
+
+columns:
+  price:              {type: DOUBLE, required: true, minimum: 20, maximum: 1000, description: Euros per night}
+  room_type:          {type: VARCHAR, required: true, description: Entire home or private room}
+  neighbourhood:      {type: VARCHAR, required: true, description: One of the 15 areas of Rome}
+  guests:             {type: BIGINT, required: true, minimum: 1, maximum: 16, description: Maximum number of guests}
+  bedrooms:           {type: DOUBLE, max_missing_pct: 5, minimum: 0, maximum: 50, description: Number of bedrooms}
+  beds:               {type: DOUBLE, max_missing_pct: 5, minimum: 0, maximum: 50, description: Number of beds}
+  bathrooms:          {type: DOUBLE, max_missing_pct: 5, minimum: 0, maximum: 50, description: Number of bathrooms}
+  shared_bathroom:    {type: BOOLEAN, max_missing_pct: 5, description: The bathroom is shared}
+  km_colosseum:       {type: DOUBLE, required: true, minimum: 0, maximum: 40, description: Distance from the Colosseum}
+  km_vatican:         {type: DOUBLE, required: true, minimum: 0, maximum: 40, description: Distance from St Peter's Square}
+  km_trevi:           {type: DOUBLE, required: true, minimum: 0, maximum: 40, description: Distance from the Trevi Fountain}
+  km_termini:         {type: DOUBLE, required: true, minimum: 0, maximum: 40, description: Distance from Termini station}
+  rating:             {type: DOUBLE, max_missing_pct: 25, minimum: 0, maximum: 5, description: Average review score}
+  reviews:            {type: BIGINT, required: true, minimum: 0, maximum: 10000, description: Number of reviews}
+  amenities:          {type: BIGINT, required: true, minimum: 0, maximum: 300, description: Number of amenities declared}
+  air_conditioning:   {type: BOOLEAN, required: true, description: Air conditioning declared}
+  elevator:           {type: BOOLEAN, required: true, description: Elevator declared}
+  pool:               {type: BOOLEAN, required: true, description: Pool declared}
+  hot_tub:            {type: BOOLEAN, required: true, description: Hot tub declared}
+  nights:             {type: BIGINT, required: true, minimum: 1, maximum: 7, description: Nights in the price quote}
+  checkin_month:      {type: BIGINT, required: true, minimum: 9, maximum: 10, description: Month of arrival}
+  weekend:            {type: BOOLEAN, required: true, description: Arrival on Friday or Saturday}
+  area_id:            {type: BIGINT, required: true, description: Small area of about 100 m. Used only to split the data}

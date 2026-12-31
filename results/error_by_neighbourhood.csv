@@ -1,0 +1,16 @@
+neighbourhood,listings,median_price_eur,median_error_pct,median_difference_pct
+I Centro Storico,3041,245.9,16.3,0.8
+II Parioli/Nomentano,307,175.0,15.4,-2.9
+III Monte Sacro,73,126.0,14.0,4.3
+IV Tiburtina,83,129.0,13.6,-0.6
+IX Eur,57,140.0,14.2,5.2
+V Prenestino/Centocelle,247,126.0,13.5,-0.9
+VI Roma delle Torri,41,115.0,21.3,9.7
+VII San Giovanni/Cinecittà,465,160.0,15.3,0.3
+VIII Appia Antica,136,149.8,12.7,-1.0
+X Ostia/Acilia,172,121.3,18.0,-0.4
+XI Arvalia/Portuense,81,143.0,12.4,-3.4
+XII Monte Verde,219,156.5,18.0,-2.6
+XIII Aurelia,339,170.0,15.1,3.2
+XIV Monte Mario,92,146.5,12.7,3.8
+XV Cassia/Flaminia,63,160.0,22.6,-14.1

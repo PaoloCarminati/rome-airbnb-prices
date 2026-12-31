@@ -1,0 +1,41 @@
+check,problems
+no personal or identifying columns,0
+columns and types match the contract,0
+the table is not empty,0
+price is always present,0
+price is between 20 and 1000,0
+room_type is always present,0
+neighbourhood is always present,0
+guests is always present,0
+guests is between 1 and 16,0
+bedrooms is missing in no more than 5% of rows,0
+bedrooms is between 0 and 50,0
+beds is missing in no more than 5% of rows,0
+beds is between 0 and 50,0
+bathrooms is missing in no more than 5% of rows,0
+bathrooms is between 0 and 50,0
+shared_bathroom is missing in no more than 5% of rows,0
+km_colosseum is always present,0
+km_colosseum is between 0 and 40,0
+km_vatican is always present,0
+km_vatican is between 0 and 40,0
+km_trevi is always present,0
+km_trevi is between 0 and 40,0
+km_termini is always present,0
+km_termini is between 0 and 40,0
+rating is missing in no more than 25% of rows,0
+rating is between 0 and 5,0
+reviews is always present,0
+reviews is between 0 and 10000,0
+amenities is always present,0
+amenities is between 0 and 300,0
+air_conditioning is always present,0
+elevator is always present,0
+pool is always present,0
+hot_tub is always present,0
+nights is always present,0
+nights is between 1 and 7,0
+checkin_month is always present,0
+checkin_month is between 9 and 10,0
+weekend is always present,0
+area_id is always present,0

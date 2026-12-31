@@ -1,0 +1,4 @@
+model,average_error_eur,median_error_pct,within_20_pct
+Typical price,77.7,27.2,37.4
+Linear model,56.1,18.0,54.4
+Decision trees,50.3,15.9,60.0

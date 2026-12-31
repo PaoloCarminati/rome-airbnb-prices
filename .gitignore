@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+
+# Original file (it contains host names) and database
+data/
